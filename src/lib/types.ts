@@ -131,6 +131,30 @@ export interface ProgressionChapter {
   steps: ProgressionStep[];
 }
 
+export interface MysteryGift {
+  id: string;
+  name: string;
+  level: number | null;
+  detail: string;
+  /** How many distinct distributions of this gift the source lists. */
+  count?: number;
+  versionNotes?: Partial<Record<Version, string>>;
+}
+
+export interface MysteryGiftSection {
+  id: string;
+  title: string;
+  note?: string;
+  gifts: MysteryGift[];
+}
+
+export interface MysteryGiftGame {
+  id: string;
+  label: string;
+  gen: 4 | 5;
+  sections: MysteryGiftSection[];
+}
+
 export interface Reminder {
   id: string;
   eventId: string;

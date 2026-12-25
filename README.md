@@ -4,7 +4,8 @@ Companion web para **Pokémon HeartGold / SoulSilver**: eventos diarios y semana
 revanchas (rematches) de líderes y entrenadores, y una ruta diaria que minimiza los
 cruces entre Johto y Kanto. App estática, pensada para **GitHub Pages**.
 
-> Todos los datos provienen de **[Serebii.net](https://www.serebii.net/heartgoldsoulsilver)**.
+> Los datos provienen de **[Serebii.net](https://www.serebii.net/heartgoldsoulsilver)**, salvo los de
+> Regalo misterioso (ver [Datos](#datos-srclibdata)).
 > Proyecto de fans, sin afiliación con Nintendo / Game Freak.
 
 ## Funcionalidades
@@ -19,6 +20,9 @@ cruces entre Johto y Kanto. App estática, pensada para **GitHub Pages**.
   gimnasios de Kanto, Liga x2, Red y los legendarios/regalos del post-juego — con línea de tiempo,
   tablero de las 16 medallas, links a Serebii y checklist permanente. La misma guía en texto está
   en [`PROGRESION.md`](PROGRESION.md).
+
+- **Regalos**: eventos de Regalo misterioso separados por juego (HGSS, DP, Platinum, Gen V), con los pasos
+  para conectarse por DNS.
 
 ## Arquitectura
 
@@ -39,6 +43,8 @@ serebii  ──(npm run scrape)──▶  src/lib/data/*.json  ──▶  app Sv
 | `gym-rematches.json` | `gym-rematch.shtml` | Curado a mano |
 | `map.json` | — | Curado a mano (la topología no está tabulada en Serebii) |
 | `progression.json` | Bulbapedia / Serebii | Curado a mano; `PROGRESION.md` se genera desde acá |
+
+| `mystery-gifts.json` | r/wiimmfi; detalles de Shacknews / PokéBase | Curado a mano (cita sus fuentes en `sources`) |
 
 Cada JSON incluye `sourceUrl` para la atribución en la UI.
 

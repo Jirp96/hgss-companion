@@ -3,6 +3,7 @@ import gymJson from './data/gym-rematches.json';
 import trainerJson from './data/trainer-rematches.json';
 import mapJson from './data/map.json';
 import progressionJson from './data/progression.json';
+import giftsJson from './data/mystery-gifts.json';
 import type {
   GameEvent,
   GymLeader,
@@ -13,6 +14,7 @@ import type {
   ProgressionChapter,
   ProgressionStep,
   BadgeInfo,
+  MysteryGiftGame,
 } from './types';
 
 export const events = eventsJson.events as GameEvent[];
@@ -59,3 +61,7 @@ export const badges: { badge: BadgeInfo; stepId: string }[] = progressionSteps
 export const mapNodes = mapJson.nodes as MapNode[];
 export const walkEdges = mapJson.walkEdges as WalkEdge[];
 export const crossEdges = mapJson.crossEdges as CrossEdge[];
+
+export const mysteryGiftGames = giftsJson.games as MysteryGiftGame[];
+export const mysteryGiftDns = giftsJson.dns;
+export const mysteryGiftSources = giftsJson.sources;

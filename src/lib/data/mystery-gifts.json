@@ -1,0 +1,646 @@
+{
+  "sources": [
+    {
+      "label": "r/wiimmfi: DNS Gen IV & V events list",
+      "url": "https://www.reddit.com/r/wiimmfi/comments/fugd8l/dns_gen_iv_v_events_list_inside/"
+    },
+    {
+      "label": "Shacknews (2018)",
+      "url": "https://www.shacknews.com/article/108512/how-to-unlock-gen-4-and-5-pokemon-mystery-events-in-2018"
+    },
+    {
+      "label": "PokéBase (PokemonDB)",
+      "url": "https://pokemondb.net/pokebase/383345/how-to-obtain-all-the-gen-4-5-mystery-gifts"
+    }
+  ],
+  "dns": {
+    "primary": "167.235.229.36",
+    "alternatives": [
+      "178.62.43.212",
+      "164.132.44.106"
+    ]
+  },
+  "games": [
+    {
+      "id": "hgss",
+      "label": "HeartGold / SoulSilver",
+      "gen": 4,
+      "sections": [
+        {
+          "id": "pokemon",
+          "title": "Pokémon",
+          "gifts": [
+            {
+              "id": "hgss-jirachi",
+              "name": "Jirachi",
+              "level": 5,
+              "detail": "Verano 2010"
+            },
+            {
+              "id": "hgss-celebi",
+              "name": "Celebi",
+              "level": 50,
+              "detail": "Winter 2011"
+            },
+            {
+              "id": "hgss-suicune-shiny",
+              "name": "Suicune shiny",
+              "level": 30,
+              "detail": "Winter 2011"
+            },
+            {
+              "id": "hgss-entei-shiny",
+              "name": "Entei shiny",
+              "level": 30,
+              "detail": "Winter 2011"
+            },
+            {
+              "id": "hgss-raikou-shiny",
+              "name": "Raikou shiny",
+              "level": null,
+              "detail": ""
+            },
+            {
+              "id": "hgss-crobat",
+              "name": "Crobat",
+              "level": 30,
+              "detail": "Worlds 2010"
+            },
+            {
+              "id": "hgss-pikachu-de-ash",
+              "name": "Pikachu de Ash",
+              "level": 50,
+              "detail": "Toys \"R\" Us"
+            },
+            {
+              "id": "hgss-mew",
+              "name": "Mew",
+              "level": 5,
+              "detail": "Otoño 2010"
+            },
+            {
+              "id": "hgss-eevee-shiny",
+              "name": "Eevee shiny",
+              "level": 50,
+              "detail": "Video Game Championship 2010"
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "title": "Objetos y recorridos",
+          "gifts": [
+            {
+              "id": "hgss-enigma-stone",
+              "name": "Enigma Stone",
+              "level": null,
+              "detail": "Objeto que habilita un encuentro con un Pokémon de nivel 40.",
+              "versionNotes": {
+                "HG": "En HeartGold: Latios.",
+                "SS": "En SoulSilver: Latias."
+              }
+            },
+            {
+              "id": "hgss-yellow-forest",
+              "name": "Yellow Forest",
+              "level": null,
+              "detail": "Recorrido del Pokéwalker: solo Pikachu"
+            },
+            {
+              "id": "hgss-winner-s-path",
+              "name": "Winner's Path",
+              "level": null,
+              "detail": "Recorrido del Pokéwalker"
+            },
+            {
+              "id": "hgss-amity-meadows",
+              "name": "Amity Meadows",
+              "level": null,
+              "detail": "Recorrido del Pokéwalker (japonés)"
+            },
+            {
+              "id": "hgss-rally",
+              "name": "Rally",
+              "level": null,
+              "detail": "Recorrido del Pokéwalker (japonés)"
+            },
+            {
+              "id": "hgss-sightseeing",
+              "name": "Sightseeing",
+              "level": null,
+              "detail": "Recorrido del Pokéwalker (japonés)"
+            },
+            {
+              "id": "hgss-lock-capsule",
+              "name": "Lock Capsule",
+              "level": null,
+              "detail": "No oficial; va en una sección aparte de las Wonder Cards"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dp",
+      "label": "Diamond / Pearl",
+      "gen": 4,
+      "sections": [
+        {
+          "id": "pokemon",
+          "title": "Pokémon",
+          "gifts": [
+            {
+              "id": "dp-jirachi",
+              "name": "Jirachi",
+              "level": 5,
+              "detail": "Verano 2010"
+            },
+            {
+              "id": "dp-celebi",
+              "name": "Celebi",
+              "level": 50,
+              "detail": "Winter 2011"
+            },
+            {
+              "id": "dp-milotic-shiny",
+              "name": "Milotic shiny",
+              "level": 50,
+              "detail": "Video Game Championships 2009"
+            },
+            {
+              "id": "dp-suicune-shiny",
+              "name": "Suicune shiny",
+              "level": 30,
+              "detail": "Evento GameStop"
+            },
+            {
+              "id": "dp-entei-shiny",
+              "name": "Entei shiny",
+              "level": 30,
+              "detail": "Evento GameStop"
+            },
+            {
+              "id": "dp-raikou-shiny",
+              "name": "Raikou shiny",
+              "level": 30,
+              "detail": "Evento GameStop"
+            },
+            {
+              "id": "dp-pichu-shiny",
+              "name": "Pichu shiny",
+              "level": 30,
+              "detail": "Primavera 2010. Llevado a HGSS puede dar al Pichu Picoreja"
+            },
+            {
+              "id": "dp-pikachu-de-ash",
+              "name": "Pikachu de Ash",
+              "level": 50,
+              "detail": "Phantom Champion Zoroark 2010"
+            },
+            {
+              "id": "dp-pikachu",
+              "name": "Pikachu",
+              "level": 20,
+              "detail": "Nintendo Zone; sabe Present"
+            },
+            {
+              "id": "dp-crobat",
+              "name": "Crobat",
+              "level": 30,
+              "detail": "Worlds 2010"
+            },
+            {
+              "id": "dp-regigigas",
+              "name": "Regigigas",
+              "level": 100,
+              "detail": "Toys \"R\" Us (EE. UU.) · Película (Europa)",
+              "count": 2
+            },
+            {
+              "id": "dp-deoxys",
+              "name": "Deoxys",
+              "level": 50,
+              "detail": "GameStop 2008"
+            },
+            {
+              "id": "dp-arceus",
+              "name": "Arceus",
+              "level": 100,
+              "detail": "Toys \"R\" Us 2009"
+            },
+            {
+              "id": "dp-manaphy",
+              "name": "Manaphy",
+              "level": 50,
+              "detail": "JB Hi-Fi (Australia) · Toys \"R\" Us · Nintendo World",
+              "count": 4
+            },
+            {
+              "id": "dp-weavile",
+              "name": "Weavile",
+              "level": 30,
+              "detail": "Worlds 2009"
+            },
+            {
+              "id": "dp-lucario",
+              "name": "Lucario",
+              "level": 30,
+              "detail": "Worlds 2008"
+            },
+            {
+              "id": "dp-dragonite",
+              "name": "Dragonite",
+              "level": 50,
+              "detail": "Toys \"R\" Us"
+            },
+            {
+              "id": "dp-darkrai",
+              "name": "Darkrai",
+              "level": 50,
+              "detail": "ALAMOS; 4 posibles con distinto ID",
+              "count": 4
+            },
+            {
+              "id": "dp-shaymin",
+              "name": "Shaymin",
+              "level": 50,
+              "detail": "El autor del post duda de que el tercero se consiga por este método: puede haber sido un evento local europeo.",
+              "count": 3
+            }
+          ],
+          "note": "El autor del post solo tiene Pearl; estima que en Diamond salen los mismos."
+        },
+        {
+          "id": "extras",
+          "title": "Objetos y aplicaciones",
+          "gifts": [
+            {
+              "id": "dp-lucario-doll",
+              "name": "Lucario Doll",
+              "level": null,
+              "detail": "Muñeco"
+            },
+            {
+              "id": "dp-member-card",
+              "name": "Member Card",
+              "level": null,
+              "detail": "Objeto clave"
+            },
+            {
+              "id": "dp-oak-s-letter",
+              "name": "Oak's Letter",
+              "level": null,
+              "detail": "Objeto clave"
+            },
+            {
+              "id": "dp-azure-flute",
+              "name": "Azure Flute",
+              "level": null,
+              "detail": "Objeto clave (no oficial)"
+            },
+            {
+              "id": "dp-feeling-checker",
+              "name": "Feeling Checker",
+              "level": null,
+              "detail": "Aplicación del Poké-reloj"
+            },
+            {
+              "id": "dp-stopwatch",
+              "name": "Stopwatch",
+              "level": null,
+              "detail": "Aplicación del Poké-reloj"
+            },
+            {
+              "id": "dp-alarm-clock",
+              "name": "Alarm Clock",
+              "level": null,
+              "detail": "Aplicación del Poké-reloj"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt",
+      "label": "Platinum",
+      "gen": 4,
+      "sections": [
+        {
+          "id": "pokemon",
+          "title": "Pokémon",
+          "gifts": [
+            {
+              "id": "pt-jirachi",
+              "name": "Jirachi",
+              "level": 5,
+              "detail": "Verano 2010"
+            },
+            {
+              "id": "pt-celebi",
+              "name": "Celebi",
+              "level": 50,
+              "detail": "Winter 2011"
+            },
+            {
+              "id": "pt-milotic-shiny",
+              "name": "Milotic shiny",
+              "level": 50,
+              "detail": "Video Game Championships 2009"
+            },
+            {
+              "id": "pt-suicune-shiny",
+              "name": "Suicune shiny",
+              "level": 30,
+              "detail": "Evento GameStop"
+            },
+            {
+              "id": "pt-entei-shiny",
+              "name": "Entei shiny",
+              "level": 30,
+              "detail": "Evento GameStop"
+            },
+            {
+              "id": "pt-raikou-shiny",
+              "name": "Raikou shiny",
+              "level": 30,
+              "detail": "Evento GameStop"
+            },
+            {
+              "id": "pt-pichu-shiny",
+              "name": "Pichu shiny",
+              "level": 30,
+              "detail": "Primavera 2010. Llevado a HGSS puede dar al Pichu Picoreja"
+            },
+            {
+              "id": "pt-crobat",
+              "name": "Crobat",
+              "level": 30,
+              "detail": "Worlds 2010",
+              "count": 2
+            },
+            {
+              "id": "pt-pikachu-de-ash",
+              "name": "Pikachu de Ash",
+              "level": 50,
+              "detail": "Phantom Champion Zoroark 2010"
+            },
+            {
+              "id": "pt-regigigas",
+              "name": "Regigigas",
+              "level": 100,
+              "detail": "Toys \"R\" Us (EE. UU.) · Película (Europa)"
+            },
+            {
+              "id": "pt-arceus",
+              "name": "Arceus",
+              "level": 100,
+              "detail": "Toys \"R\" Us 2009"
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "title": "Objetos y aplicaciones",
+          "gifts": [
+            {
+              "id": "pt-lucario-doll",
+              "name": "Lucario Doll",
+              "level": null,
+              "detail": "Muñeco"
+            },
+            {
+              "id": "pt-secret-key",
+              "name": "Secret Key",
+              "level": null,
+              "detail": "Objeto clave"
+            },
+            {
+              "id": "pt-member-card",
+              "name": "Member Card",
+              "level": null,
+              "detail": "Objeto clave"
+            },
+            {
+              "id": "pt-oak-s-letter",
+              "name": "Oak's Letter",
+              "level": null,
+              "detail": "Objeto clave"
+            },
+            {
+              "id": "pt-azure-flute",
+              "name": "Azure Flute",
+              "level": null,
+              "detail": "Objeto clave (no oficial)"
+            },
+            {
+              "id": "pt-stopwatch",
+              "name": "Stopwatch",
+              "level": null,
+              "detail": "Aplicación del Poké-reloj"
+            },
+            {
+              "id": "pt-alarm-clock",
+              "name": "Alarm Clock",
+              "level": null,
+              "detail": "Aplicación del Poké-reloj"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gen5",
+      "label": "Black / White / B2 / W2",
+      "gen": 5,
+      "sections": [
+        {
+          "id": "pokemon",
+          "title": "Pokémon",
+          "gifts": [
+            {
+              "id": "gen5-scrafty",
+              "name": "Scrafty",
+              "level": 50,
+              "detail": "Worlds 2011"
+            },
+            {
+              "id": "gen5-karrablast",
+              "name": "Karrablast",
+              "level": 50,
+              "detail": "Pokémon Day, Europa, verano 2011"
+            },
+            {
+              "id": "gen5-pikachu",
+              "name": "Pikachu",
+              "level": 50,
+              "detail": "Worlds 2012; sabe Fly"
+            },
+            {
+              "id": "gen5-pikachu-2",
+              "name": "Pikachu",
+              "level": 100,
+              "detail": "Pika Pika Carnival, Singapur 2012 (OT: Fes)"
+            },
+            {
+              "id": "gen5-pikachu-3",
+              "name": "Pikachu",
+              "level": 100,
+              "detail": "Pokémon Day, Alemania, verano 2012"
+            },
+            {
+              "id": "gen5-victini",
+              "name": "Victini",
+              "level": 50,
+              "detail": "Película 2012; sabe V-create"
+            },
+            {
+              "id": "gen5-mewtwo",
+              "name": "Mewtwo",
+              "level": 70,
+              "detail": "Primer aniversario, febrero 2012"
+            },
+            {
+              "id": "gen5-mewtwo-2",
+              "name": "Mewtwo",
+              "level": 100,
+              "detail": "Preventa de Genesect ExtremeSpeed, Japón 2013"
+            },
+            {
+              "id": "gen5-darkrai",
+              "name": "Darkrai",
+              "level": 50,
+              "detail": "Mayo 2012, Dark Explorers"
+            },
+            {
+              "id": "gen5-keldeo",
+              "name": "Keldeo",
+              "level": 15,
+              "detail": "Verano 2012, previo a B2/W2"
+            },
+            {
+              "id": "gen5-larvitar-shiny",
+              "name": "Larvitar shiny",
+              "level": 5,
+              "detail": "Worlds 2012"
+            },
+            {
+              "id": "gen5-dialga-shiny",
+              "name": "Dialga shiny",
+              "level": 100,
+              "detail": "GameStop, verano 2013"
+            },
+            {
+              "id": "gen5-palkia-shiny",
+              "name": "Palkia shiny",
+              "level": 100,
+              "detail": "GameStop, verano 2013"
+            },
+            {
+              "id": "gen5-giratina-shiny",
+              "name": "Giratina shiny",
+              "level": 100,
+              "detail": "GameStop, verano 2013"
+            },
+            {
+              "id": "gen5-smeargle",
+              "name": "Smeargle",
+              "level": 50,
+              "detail": "Worlds 2013"
+            },
+            {
+              "id": "gen5-metagross-shiny",
+              "name": "Metagross shiny",
+              "level": 45,
+              "detail": "Regionales 2013 (de Ray)"
+            },
+            {
+              "id": "gen5-meloetta",
+              "name": "Meloetta",
+              "level": 50,
+              "detail": "GameStop / EB Games / GAME, primavera 2013"
+            },
+            {
+              "id": "gen5-zekrom",
+              "name": "Zekrom",
+              "level": 100,
+              "detail": "Para Black. Primavera 2012; sabe Bolt Strike"
+            },
+            {
+              "id": "gen5-reshiram",
+              "name": "Reshiram",
+              "level": 100,
+              "detail": "Para White. Primavera 2012"
+            },
+            {
+              "id": "gen5-zoroark",
+              "name": "Zoroark",
+              "level": 50,
+              "detail": "Toys \"R\" Us, verano 2011"
+            },
+            {
+              "id": "gen5-shelmet",
+              "name": "Shelmet",
+              "level": 50,
+              "detail": "Pokémon Day, Europa, 2011"
+            },
+            {
+              "id": "gen5-ludicolo",
+              "name": "Ludicolo",
+              "level": 30,
+              "detail": "Regionales de primavera 2013 (de Woler)"
+            },
+            {
+              "id": "gen5-cloyster",
+              "name": "Cloyster",
+              "level": 30,
+              "detail": "Regionales de invierno 2013 (de Abram)"
+            },
+            {
+              "id": "gen5-huevo-secreto",
+              "name": "Huevo secreto",
+              "level": null,
+              "detail": "Toys \"R\" Us 2011: al azar Pidove de Ash, Axew de Iris o Pansage de Cilan"
+            }
+          ],
+          "note": "El autor del post solo tiene White; estima que en Black salen los mismos y que en B2/W2 probablemente haya menos."
+        },
+        {
+          "id": "b2w2",
+          "title": "Exclusivos de Black 2 / White 2",
+          "gifts": [
+            {
+              "id": "b2w2-keldeo",
+              "name": "Keldeo",
+              "level": null,
+              "detail": ""
+            },
+            {
+              "id": "b2w2-deoxys",
+              "name": "Deoxys",
+              "level": 100,
+              "detail": "2013"
+            },
+            {
+              "id": "b2w2-genesect",
+              "name": "Genesect",
+              "level": 15,
+              "detail": "Lanzamiento de B2/W2, otoño 2012; sabe Techno Blast"
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "title": "Objetos",
+          "gifts": [
+            {
+              "id": "gen5-liberty-pass",
+              "name": "Liberty Pass",
+              "level": null,
+              "detail": "Objeto para llegar hasta Victini"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
