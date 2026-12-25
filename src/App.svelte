@@ -8,14 +8,16 @@
   import RematchesView from './components/RematchesView.svelte';
   import RouteView from './components/RouteView.svelte';
   import ProgressionView from './components/ProgressionView.svelte';
+  import MysteryGiftView from './components/MysteryGiftView.svelte';
 
-  type Tab = 'today' | 'week' | 'rematches' | 'route' | 'progression';
+  type Tab = 'today' | 'week' | 'rematches' | 'route' | 'progression' | 'gifts';
   const tabs: { id: Tab; label: string; icon: string }[] = [
     { id: 'today', label: 'Hoy', icon: '📅' },
     { id: 'week', label: 'Semana', icon: '🗓' },
     { id: 'rematches', label: 'Rematches', icon: '📞' },
     { id: 'route', label: 'Ruta', icon: '🧭' },
     { id: 'progression', label: 'Progresión', icon: '🏅' },
+    { id: 'gifts', label: 'Regalos', icon: '🎁' },
   ];
   let active: Tab = 'today';
 
@@ -56,11 +58,14 @@
     <RouteView />
   {:else if active === 'progression'}
     <ProgressionView />
+  {:else if active === 'gifts'}
+    <MysteryGiftView />
   {/if}
 </main>
 
 <footer class="container foot muted">
-  Datos de <a href="https://www.serebii.net/heartgoldsoulsilver" target="_blank" rel="noopener noreferrer">Serebii.net</a>.
+  Datos de <a href="https://www.serebii.net/heartgoldsoulsilver" target="_blank" rel="noopener noreferrer">Serebii.net</a>
+  (regalos misteriosos: fuentes citadas en su sección).
   Proyecto de fans, sin afiliación con Nintendo / Game Freak.
 </footer>
 
